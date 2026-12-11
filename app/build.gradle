@@ -1,0 +1,30 @@
+plugins {
+    id 'com.android.application' version '8.0.2'
+}
+
+android {
+    namespace 'com.spy.app' // Ganti dengan nama paketmu
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.spy.app"
+        minSdk 21
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    // Tambahkan library lain jika diperlukan
+}
