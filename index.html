@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spy Dashboard</title>
+    <style>
+        body { font-family: sans-serif; background: #1a1a1a; color: white; padding: 20px; }
+        h1 { text-align: center; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+        .card { background: #333; padding: 10px; border-radius: 8px; text-align: center; }
+        img { width: 100%; height: 150px; object-fit: cover; border-radius: 5px; }
+        audio { width: 100%; margin-top: 5px; }
+    </style>
+</head>
+<body>
+    <h1>🕵️ Spy Dashboard</h1>
+    
+    <h3>Foto Terbaru</h3>
+    <div class="grid">
+        <!-- Contoh Tampilan Foto -->
+        <div class="card">
+            <img src="https://via.placeholder.com/150" alt="Foto 1">
+            <p>Camera 1.jpg</p>
+        </div>
+        <div class="card">
+            <img src="https://via.placeholder.com/150" alt="Foto 2">
+            <p>Camera 2.jpg</p>
+        </div>
+    </div>
+
+    <h3>Rekaman Suara</h3>
+    <div class="grid">
+        <div class="card">
+            <audio controls src="rekaman1.mp3"></audio>
+        </div>
+    </div>
+</body>
+</html>
